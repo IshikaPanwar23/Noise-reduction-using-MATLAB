@@ -1,6 +1,6 @@
 # Noise Reduction in Signal Processing 🎧
 
-This project explores various techniques for reducing noise in real-world signals using MATLAB, focusing on the **Least Mean Square (LMS) algorithm**. It's part of our coursework for the *BECE301L - Digital Signal Processing* lab at VIT Chennai.
+This project explores various techniques for reducing noise in real-world signals using MATLAB, focusing on the **Least Mean Square (LMS) algorithm**.
 
 ## 📌 Project Overview
 
